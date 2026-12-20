@@ -95,7 +95,7 @@ An interactive Power BI dashboard designed to analyze business performance throu
  - Step 18 : The report was then published to Power BI Service.
  
  
-![Publish_Message](<img width="635" height="391" alt="Screenshot 2026-12-20 005650" src="https://github.com/user-attachments/assets/066eb42c-9bf9-414d-9773-41fd356b424f" />)
+([<img width="635" height="391" alt="Screenshot 2026-12-20 005650" src="https://github.com/user-attachments/assets/066eb42c-9bf9-414d-9773-41fd356b424f" />](https://github.com/Ayush202005-tech/Power-BI-Sales-Performance-Dashboard/blob/main/Screenshot%202026-12-20%20005650.png?raw=true))
 
 # Snapshot of Dashboard (Power BI Service)
 
