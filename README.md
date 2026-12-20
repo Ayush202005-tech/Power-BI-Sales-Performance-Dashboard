@@ -99,96 +99,64 @@ An interactive Power BI dashboard designed to analyze business performance throu
 
 # Power BI Dashboard (Power BI Service)
 
-![Power BI Desktop Report](Screenshot%202026-12-20%20005650.png)
+![[Power BI Desktop Report](Screenshot%202026-12-20%20005650.png)](https://github.com/Ayush202005-tech/Power-BI-Sales-Performance-Dashboard/blob/main/Screenshot%202026-12-20%20161648.png?raw=true)
 
  
- # Report Snapshot (Power BI DESKTOP)
-
- 
-(https://user-images.githubusercontent.com/102996550/174074051-4f08287a-0568-4fdf-8ac9-6762e0d8fa94.jpg)
-
 # Insights
 
-A single page report was created on Power BI Desktop & it was then published to Power BI Service.
+A Sales Analytics Dashboard was created using Power BI Desktop. The dashboard contains different visualizations to analyse sales performance, profit, products, customers, promotions and business trends.
 
-Following inferences can be drawn from the dashboard;
+The following inferences can be drawn from the dashboard:
 
-### [1] Total Number of Customers = 129880
+### [1] Sales and Order Analysis
 
-   Number of satisfied Customers (Male) = 28159 (21.68 %)
+1. The total number of orders is represented using the Order ID field.
+2. Total Net Sales are analysed to understand the overall sales performance of the business.
+3. Sales trends are analysed over different time periods using date-wise visualizations.
+4. The dashboard helps identify changes in sales performance over time.
 
-   Number of satisfied Customers (Female) = 28269 (21.76 %)
+### [2] Product-wise Analysis
 
-   Number of neutral/unsatisfied customers (Male) = 35822 (27.58 %)
+1. Product-wise Net Sales are analysed to identify the products generating higher revenue.
+2. Units Sold are compared across different products to understand customer purchasing patterns.
+3. Product-wise Profit is analysed to identify the most profitable products.
+4. The analysis helps identify products with better sales and profit performance.
 
-   Number of neutral/unsatisfied customers (Female) = 37630 (28.97 %)
+### [3] Customer Analysis
 
+1. Customer-wise sales performance is analysed using customer information.
+2. City-wise Total Sales are represented using map visualizations.
+3. The geographical analysis helps identify cities contributing to business revenue.
+4. Customer-level transaction details are available in the detailed table.
 
-           thus, higher number of customers are neutral/unsatisfied.
-           
-### [2] Average Ratings
+### [4] Promotion and Discount Analysis
 
-    a) Baggage Handling - 3.63/5
-    b) Check-in Service - 3.31/5
-    c) Cleanliness - 3.29/5
-    d) Ease of online booking - 2.88/5
-    e) Food & Drink - 3.21/5
-    f) In-flight Entertainment - 3.36/5
-    g) In-flight service - 3.64/5
-    h) In-flight Wifi service - 2.81/5
-    i) Leg room service - 3.37/5
-    j) On-board service - 3.38/5
-    k) Online boarding - 3.33/5
-    l) Seat comfort - 3.44/5
-    m) Departure & arrival convenience - 3.22/5
-  
-  while calculating average rating, null values have been ignored as they were not relevant for some customers. 
-  
-  These ratings will change if different visual filters will be applied.  
-  
-  ### [3] Average Delay 
-  
-      a) Average delay in arrival(minutes) - 15.09
-      b) Average delay in departure(minutes) - 14.71
-Average delay will change if different visual filters will be applied.
+1. Different promotions are analysed based on their discount values.
+2. Promotion-wise discount analysis helps identify the discounts offered under different promotional campaigns.
+3. Discount Percentages and Discount Values are included in the detailed transaction table.
+4. This analysis helps understand the use of promotional offers in sales transactions.
 
- ### [4] Some other insights
- 
- ### Class
- 
- 1.1) 47.87 % customers travelled by Business class.
- 
- 1.2) 44.89 % customers travelled by Economy class.
- 
- 1.3) 7.25 % customers travelled by Economy plus class.
- 
-         thus, maximum customers travelled by Business class.
- 
- ### Age Group
- 
- 2.1)  21.69 % customers belong to '0-25' age group.
- 
- 2.2)  52.44 % customers belong to '25-50' age group.
- 
- 2.3)  25.57 % customers belong to '50-75' age group.
- 
- 2.4)  0.31 % customers belong to '75-100' age group.
- 
-         thus, maximum customers belong to '25-50' age group.
-         
-### Customer Type
+### [5] Sales and Profit Analysis
 
-3.1) 18.31 % customers have customer type 'First time'.
+1. Total Net Sales and Profit are analysed using different visualizations.
+2. Product-wise sales and profit comparisons help identify better-performing products.
+3. The relationship between Net Sales and Profit is analysed using a scatter chart.
+4. The analysis helps understand the profitability of the business.
 
-3.2) 81.69 % customers have customer type 'returning'.
-       
-       thus, more customers have customer type 'returning'.
+### [6] Date-wise Analysis
 
-### Type of travel
+1. Net Sales are analysed according to different years.
+2. Profit is also analysed using date-based visualizations.
+3. Date slicers are provided to filter the report according to the selected time period.
+4. This helps users understand sales and profit trends for different periods.
 
-4.1) 69.06 % customers have travel type 'Business'.
+### [7] Other Insights
 
-4.2) 30.94 % customers have travel type 'Personal'.
+1. Product Name, Customer Name, Promotion Name and Date filters are provided for interactive analysis.
+2. Users can select different filters to analyse specific products, customers, promotions and time periods.
+3. A detailed transaction table provides information such as Customer ID, Order ID, Date, Product ID, Net Sales, Profit and Discount Values.
+4. The dashboard provides an overall view of business performance and supports data-driven decision-making.
 
-        thus, more customers have travel type 'Business'.
+**Conclusion:**
 
+The Sales Analytics Dashboard provides a comprehensive analysis of sales, profit, products, customers and promotional activities. It helps identify business trends, understand product performance and analyse revenue and profitability using interactive Power BI visualizations.
