@@ -101,6 +101,7 @@ An interactive Power BI dashboard designed to analyze business performance throu
 
 ![[Power BI Desktop Report](Screenshot%202026-12-20%20005650.png)](https://github.com/Ayush202005-tech/Power-BI-Sales-Performance-Dashboard/blob/main/Screenshot%202026-12-20%20161648.png?raw=true)
 
+
  
 # Insights
 
