@@ -1,9 +1,7 @@
 # Power-BI-Sales-Performance-Dashboard
 An interactive Power BI dashboard designed to analyze business performance through sales, profit, product, customer, and promotion insights. This project uses data modeling, DAX calculations, interactive filters, and visualizations to evaluate top and bottom-performing products, total sales, units sold, profitability, and business trends over time. Developed using Microsoft Power BI to support data-driven business decision-making.
 
-# Sales and Business Performance Dashboard | Power BI
-
-### Dashboard Link : [Click Here to View Power BI Sales Performance Dashboard](https://app.powerbi.com/links/7GveHd9Xd0?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&pbi_source=linkShare)
+[Click Here to View Power BI Sales Performance Dashboard](https://app.powerbi.com/links/7GveHd9Xd0?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&pbi_source=linkShare)
 
 
 ## Problem Statement
