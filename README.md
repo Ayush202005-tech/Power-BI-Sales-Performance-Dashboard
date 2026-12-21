@@ -5,7 +5,18 @@ An interactive Power BI dashboard designed to analyze business performance throu
 
 ### Dashboard Link : [https://app.powerbi.com/groups/me/reports/384d017e-e935-44dc-9e7d-1626c1a36de1/ReportSection](https://app.powerbi.com/links/7GveHd9Xd0?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&pbi_source=linkShare)
 
+
 ## Problem Statement
+
+The objective of this project is to develop an interactive Sales and Business Performance Dashboard using Microsoft Power BI to analyze business data and generate meaningful insights that support data-driven decision-making.
+
+The dashboard focuses on analyzing the top and bottom five performing products based on Sales, Profit, and Quantity Sold. It provides insights into sales trends across daily, monthly, quarterly, and yearly periods, helping identify changes in business performance over time. It also visualizes the relationship between Sales and Profit to understand profitability and enables users to compare Sales, Profit, and Quantity Sold between two selected time periods.
+
+Furthermore, the dashboard analyzes the average discount offered across different discount categories and displays the total number of orders to evaluate overall business activity. It also provides a detailed order-level view containing important information such as Sales, Profit, Discount, Net Sales, Product, Customer ID, Order Date, and Promotion Categories. Users can interact with the dashboard using different filters to explore specific business requirements.
+
+Additionally, the dashboard includes geographical sales analysis to visualize sales performance across different cities. This helps identify geographical sales patterns and understand the distribution of business performance across locations.
+
+Overall, the project aims to transform raw business data into meaningful visual insights, helping users evaluate sales performance, monitor profitability, analyze product and customer behavior, and make informed business decisions.
 
 
 ## Steps Followed
