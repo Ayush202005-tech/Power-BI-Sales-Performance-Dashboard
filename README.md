@@ -3,7 +3,7 @@ An interactive Power BI dashboard designed to analyze business performance throu
 
 # Sales and Business Performance Dashboard | Power BI
 
-### Dashboard Link : [https://app.powerbi.com/groups/me/reports/384d017e-e935-44dc-9e7d-1626c1a36de1/ReportSection](https://app.powerbi.com/links/7GveHd9Xd0?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&pbi_source=linkShare)
+### Dashboard Link : [Click Here to View Power BI Sales Performance Dashboard](https://app.powerbi.com/links/7GveHd9Xd0?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&pbi_source=linkShare)
 
 
 ## Problem Statement
